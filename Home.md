@@ -3,6 +3,6 @@
 
 ### 专为你订制的 Linux 讲堂
 
-- [第一课时] [1]
+- [第一课时]  [1]
 
 [1]:  /SectionA/headerFile
