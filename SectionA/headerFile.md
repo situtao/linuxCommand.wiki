@@ -1,5 +1,7 @@
-##  Linux 中命令格式通常被记录为：
-command __[options] [arguments]__
+Linux 中命令格式通常被记录为：
+``` shell
+command [options] [arguments]
+```
 
 >中括号代表是可选的，即命令可以不需要选项，也不需要参数
 >
