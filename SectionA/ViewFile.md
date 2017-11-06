@@ -24,7 +24,7 @@ cat [options] [arguments]
 
 #### 应用：
 ``` shell
-cat -n FILENAME1 FILENAME2 ... FILENAMEn
-cat -b FILENAME1 FILENAME2 ... FILENAMEn
-cat -s FILENAME1 FILENAME2 ... FILENAMEn
+cat -n FILENAME1 [FILENAME2 ... FILENAMEn]
+cat -b FILENAME1 [FILENAME2 ... FILENAMEn]
+cat -s FILENAME1 [FILENAME2 ... FILENAMEn]
 ```
