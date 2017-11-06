@@ -14,9 +14,13 @@ cat [options] [arguments]
     3.  将多个文件合并到一个文件(涉及到 __文件重定向__ ，下回再说)
 
 ####  可选选项：
+
 -n 或 --number 对所有输出的内容进行行号编号
+
 -b 或 --number-nonblank 类似 -n，只是不对空白行进行编号
+
 -s 或 --squeeze-blank 把连续多行的空白行替换成一行空白行输出
+
 
 #### 应用：
 ``` shell
