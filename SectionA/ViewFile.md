@@ -4,6 +4,6 @@
 
   ### 最喜欢 “猫星人”
 
-  ![猫星人](https://raw.githubusercontent.com/wiki/situtao/linuxCommand/SectionA/cat.jpg)
+  ![猫星人](https://raw.githubusercontent.com/wiki/situtao/linuxCommand/SectionA/Acat.jpg)
 
   (图片来源于百度贴吧)
