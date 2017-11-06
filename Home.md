@@ -5,4 +5,4 @@
 
 - [第一课时]  [1]
 
-[1]:  https://raw.githubusercontent.com/wiki/situtao/linuxCommand/SectionA/headerFile.md
+[1]:  https://github.com/situtao/linuxCommand/wiki/headerFile
