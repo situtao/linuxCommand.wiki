@@ -4,6 +4,6 @@
 
   ### 最喜欢 “猫星人”
 
-  ![猫星人](/SectionA/aQcat.JPEG)
+  ![cat](/SectionA/aQcat.JPEG)
 
   (图片来源于百度贴吧)
