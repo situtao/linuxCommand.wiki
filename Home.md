@@ -3,6 +3,6 @@
 
 ### 专为你订制的 Linux 讲堂
 
-- [第一课时]  [1]
+- [第一课时]  [0]
 
-[1]:  https://github.com/situtao/linuxCommand/wiki/headerFile
+[0]:  https://github.com/situtao/linuxCommand/wiki/headerFile
