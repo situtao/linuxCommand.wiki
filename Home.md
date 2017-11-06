@@ -5,4 +5,4 @@
 
 - [第一课时]  [1]
 
-[1]:  /SectionA/headerFile
+[1]:  https://raw.githubusercontent.com/wiki/situtao/linuxCommand/SectionA/headerFile
