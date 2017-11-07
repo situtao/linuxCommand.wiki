@@ -1,0 +1,16 @@
+# 在 Windows 中如何使用命令行对系统进行操作
+
+### DOS 命令
+WIN + R 组合键调出运行窗口：
+
+  - shutdown -s -h [now|N mins]   关闭计算机
+  - shutdown -r 重启计算机
+  - shutdown -l 注销计算机
+  - shutdown -a 中止关闭
+
+输入 cmd 即可弹出终端窗口：
+
+  - ping IPADDRESS [-t]
+  - cls
+  - diskpart __(Enter)__ ->  list disk __(Enter)__ ->  clean __(Enter)__
+  - netsh winsock reset
