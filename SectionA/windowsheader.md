@@ -12,5 +12,5 @@ WIN + R 组合键调出运行窗口：
 
   - ping IPADDRESS [-t]
   - cls
-  - diskpart __(Enter)__ ->  list disk __(Enter)__ ->  clean __(Enter)__
+  - diskpart __(Enter)__ ->  list disk __(Enter)__ -> select disk X __(Enter)__ ->  clean __(Enter)__
   - netsh winsock reset

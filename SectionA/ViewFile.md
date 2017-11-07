@@ -62,6 +62,7 @@ cat -s FILENAME1 [FILENAME2 ... FILENAMEn]
 
 #### 有趣的应用：
 反向列示：
+
 tac __FILENAME__
 
 ###### [返回顶部][12]
